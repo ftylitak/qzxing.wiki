@@ -15,4 +15,4 @@ This line will include everything needed in your project. Now all the functional
 
 Bare in mind that now upon building your project, you are building the QZXing as well. In that way you are free to change anything needed in the library.
 
-This is a procedure for inserting the complete source code to your project. The alternative procedure is to build the library as a dynamic or static library and use it like any other library.
+This is a procedure for inserting the complete source code to your project. The alternative procedure is to build the library as a dynamic or static library and use it like any other library. Please advise the respective [wiki page](https://github.com/ftylitak/qzxing/wiki/Using-the-QZXing-as-and-external-library-(dynamic-static)).

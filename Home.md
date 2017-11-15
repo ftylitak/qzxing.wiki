@@ -7,19 +7,19 @@ This library is mented to be very simple and will provide as simple as possible 
 
 Supported barcode types:
 
-*     UPC-A and UPC-E
-*     EAN-8 and EAN-13
-*     Code 39 
-*     Code 93
-*     Code 128
-*     ITF 
-*     Codabar
-*     RSS-14 (all variants)
-*     RSS Expanded (most variants)
-*     QR Code 
-*     Data Matrix
-*     Aztec ('beta' quality)
-*     PDF 417 ('alpha' quality) 
+* UPC-A and UPC-E
+* EAN-8 and EAN-13
+* Code 39 
+* Code 93
+* Code 128
+* ITF 
+* Codabar
+* RSS-14 (all variants)
+* RSS Expanded (most variants)
+* QR Code 
+* Data Matrix
+* Aztec ('beta' quality)
+* PDF 417 ('alpha' quality) 
 
 So, if you have a Qt project and your target is to decode a barcode contained in an image, then this is how is done...
 

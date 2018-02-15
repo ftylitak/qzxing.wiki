@@ -14,7 +14,7 @@ Examples that do not work:
 
 | Type |  Content  |
 | ------- | ------ |
-| BIZCARD | BIZCARD:N:Sean;X:Owen;T:Software Engineer;C:Google;A:76 9th Avenue, New York, NY 10011;B:+12125551212;E:srowen@google.com;; |
+| BIZCARD | BIZCARD:N:Bob;X:Ian;T:Software Engineer;C:Google;A:76 1st Avenue, Berlin;B:+12125551212;E:bob@google.com;; |
 
 # Reference
 https://github.com/zxing/zxing/wiki/Barcode-Contents
